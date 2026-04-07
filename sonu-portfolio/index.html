@@ -1,0 +1,594 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Sonu Saroj — Data Analyst based in Pune, India. SQL · Python · Power BI · Healthcare Data." />
+  <meta name="keywords" content="Data Analyst, SQL, Python, Power BI, Pune, Healthcare Data, ETL, Dashboard, Machine Learning" />
+  <meta name="author" content="Sonu Saroj" />
+  <title>Sonu Saroj · Data Analyst</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet" />
+  <script src="https://unpkg.com/@phosphor-icons/web@2.0.3/src/index.js" defer></script>
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+
+<div id="loader"><div class="loader-ring"></div></div>
+
+<!-- NAV -->
+<nav id="nav">
+  <div class="nav-inner">
+    <a href="#hero" class="nav-logo">Sonu Saroj<em>.</em></a>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a href="assets/Sonu_Saroj_Resume.pdf" download class="nav-cta">
+      <i class="ph ph-download-simple"></i> Resume
+    </a>
+    <button class="nav-hamburger" id="navHamburger" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <div class="nav-mobile" id="navMobile">
+    <a href="#about" class="mob-link">About</a>
+    <a href="#skills" class="mob-link">Skills</a>
+    <a href="#projects" class="mob-link">Projects</a>
+    <a href="#experience" class="mob-link">Experience</a>
+    <a href="#contact" class="mob-link">Contact</a>
+    <a href="assets/Sonu_Saroj_Resume.pdf" download class="mob-link mob-cta">Download Resume</a>
+  </div>
+</nav>
+
+<!-- ══════════════════════ HERO ══════════════════════ -->
+<section id="hero">
+  <div class="container">
+    <div class="hero-layout">
+
+      <div class="hero-left">
+        <div class="hero-badge reveal">
+          <span class="badge-dot"></span>
+          Available for opportunities · Pune, India
+        </div>
+
+        <h1 class="hero-name reveal rd1">Sonu Saroj</h1>
+
+        <p class="hero-title-line reveal rd2">
+          Data Analyst &nbsp;·&nbsp; SQL &nbsp;·&nbsp; Python &nbsp;·&nbsp; ML &nbsp;·&nbsp; Power BI
+        </p>
+
+        <!-- TASK 2:-->
+        <p class="hero-desc reveal rd2">
+              CS grad from Pune with a  interest in tech and data and how it connects to real decisions.
+              I spent more than a year in US healthcare operations, validating medical records, managing billing workflows,
+              and making sure nothing slipped through before it reached the client.
+              Alongside that, I was writing Python and Django code in Agile sprints for a tech startup.
+
+              Between the two, I've learned to care about both the quality of data and what you build with it.
+        </p>
+
+        <div class="hero-ctas reveal rd3">
+          <a href="#projects" class="btn-primary">View My Work <i class="ph ph-arrow-right"></i></a>
+          <a href="#contact" class="btn-ghost">Let's Talk</a>
+        </div>
+      </div>
+
+      <!-- SQL terminal style -->
+      <div class="hero-terminal reveal rd2">
+        <div class="t-bar">
+          <span class="tdot r"></span><span class="tdot y"></span><span class="tdot g"></span>
+          <span class="t-filename">analyst.py</span>
+        </div>
+        <div class="t-body">
+          <div class="tl cm td1"># Healthcare revenue gap analysis</div>
+          <div class="tl td2"><span class="kw">SELECT</span> department,</div>
+          <div class="tl td3">&nbsp;&nbsp;<span class="fn">SUM</span>(outstanding_amount) <span class="kw">AS</span> uncollected,</div>
+          <div class="tl td4">&nbsp;&nbsp;<span class="fn">COUNT</span>(patient_id) <span class="kw">AS</span> at_risk</div>
+          <div class="tl td5"><span class="kw">FROM</span> billing_records</div>
+          <div class="tl td6"><span class="kw">WHERE</span> payment_status = <span class="str">'PENDING'</span></div>
+          <div class="tl td7"><span class="kw">GROUP BY</span> department</div>
+          <div class="tl td8 t-result cm">-- Rs.27.7L uncollected · Dept 3 highest risk</div>
+          <span class="cur">|</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════ ABOUT ══════════════════════ -->
+<section id="about">
+  <div class="container">
+    <span class="eyebrow reveal">About</span>
+    <h2 class="sec-title reveal rd1">A bit about me</h2>
+    <div class="about-layout">
+      <div class="about-text reveal">
+        <p>I'm a Computer Science graduate from Pune with a keen interest in data, analytics, and machine learning. I like working on problems where the data is messy, the stakes feel real, and the output actually changes something.</p>
+        <p>My professional experience includes working as a Process Executive in US healthcare data operations at AmInfoweb where I was reviewing medical and billing records, managing payment workflows in Salesforce and tracking using Excel, and ensuring HIPAA/subpoena compliance. I was the last checkpoint before data reached the client team, which kept me very honest about accuracy.</p>
+        <p>At the same time, I was doing a part-time Python Developer internship at Zapuza — contributing to live Django projects in Agile sprints. That combination of ops discipline and dev experience is something I carry into every project I build now.</p>
+        <div class="about-links">
+          <a href="https://github.com/Sonusrj" target="_blank" rel="noopener" class="alink"><i class="ph ph-github-logo"></i> GitHub</a>
+          <a href="https://www.linkedin.com/in/sonu-saroj-0459b9243/" target="_blank" rel="noopener" class="alink"><i class="ph ph-linkedin-logo"></i> LinkedIn</a>
+        </div>
+      </div>
+
+      <div class="about-cards reveal rd2">
+        <div class="acard">
+          <i class="ph ph-heartbeat"></i>
+          <div>
+            <strong>Healthcare Data Operations</strong>
+            <p>1.4 yrs — medical &amp; billing record validation, HIPAA compliance, Salesforce workflows at AmInfoweb</p>
+          </div>
+        </div>
+        <div class="acard">
+          <i class="ph ph-code"></i>
+          <div>
+            <strong>Python Development</strong>
+            <p>Django REST APIs, Agile/JIRA sprints — 6-month part-time internship on live B2B projects at Zapuza</p>
+          </div>
+        </div>
+        <div class="acard">
+          <i class="ph ph-chart-bar"></i>
+          <div>
+            <strong>Analytics & ML Projects</strong>
+            <p>SQL → Python ETL → Power BI dashboards → ML models. End-to-end across major projects</p>
+          </div>
+        </div>
+        <div class="acard">
+          <i class="ph ph-graduation-cap"></i>
+          <div>
+            <strong>B.Sc. Computer Science</strong>
+            <p>GH Raisoni College, Pune · CGPA 8.78 / 10.0 · 2021–2024</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════ SKILLS ══════════════════════ -->
+<!-- TASK 4:-->
+<section id="skills">
+  <div class="container">
+    <span class="eyebrow reveal">Skills</span>
+    <h2 class="sec-title reveal rd1">Tools & Technologies</h2>
+
+    <div class="skills-wrapper reveal rd1">
+
+      <!-- Row 1: Core DA skills -->
+      <div class="skill-row">
+        <div class="skill-block">
+          <div class="sb-label"><i class="ph ph-database"></i> Data Analysis & Programming</div>
+          <ul class="sb-list">
+            <li>Python (Pandas · NumPy)</li>
+            <li>SQL (MySQL · PostgreSQL)</li>
+            <li>Data Cleaning & Wrangling</li>
+            <li>ETL Pipeline Design</li>
+            <li>Data Modeling</li>
+          </ul>
+        </div>
+
+        <div class="skill-block">
+          <div class="sb-label"><i class="ph ph-chart-line-up"></i> Analytics & BI</div>
+          <ul class="sb-list">
+            <li>Power BI &amp; DAX</li>
+            <li>Excel (Power Query · Pivot Tables · VLOOKUP)</li>
+            <li>Exploratory Data Analysis (EDA)</li>
+            <li>Inferential Statistics &amp; Hypothesis Testing</li>
+            <li>Business Intelligence Reporting</li>
+          </ul>
+        </div>
+
+        <div class="skill-block">
+          <div class="sb-label"><i class="ph ph-brain"></i> Machine Learning</div>
+          <ul class="sb-list">
+            <li>Supervised and unsupervised (Regression, KNN, Random Forest,K-Means Clustering)</li>
+            <li>Scikit-learn </li>
+            <li>Survival Analysis (Kaplan-Meier)</li>
+            <li>Feature Engineering</li>
+            <li>SciPy · Matplotlib · Seaborn</li>
+          </ul>
+        </div>
+
+        <div class="skill-block">
+          <div class="sb-label"><i class="ph ph-wrench"></i> Tools & Frameworks</div>
+          <ul class="sb-list">
+            <li>Git / GitHub</li>
+            <li>Jupyter/ Colab Notebook · VS code</li>
+            <li>Django · Flask </li>
+            <li>Streamlit</li>
+            <li>FAST API</li>
+            <li>AI tool (Claude,copilot)</li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════ PROJECTS ══════════════════════ -->
+<!-- TASK 5: -->
+<section id="projects">
+  <div class="container">
+    <span class="eyebrow reveal">Projects</span>
+    <h2 class="sec-title reveal rd1">Things I've built and analyzed.</h2>
+
+    <div class="filter-row reveal rd1">
+      <button class="fb active" data-filter="all">All</button>
+      <button class="fb" data-filter="analysis">Data Analysis</button>
+      <button class="fb" data-filter="ml">Machine Learning</button>
+      <button class="fb" data-filter="powerbi">Power BI</button>
+      <button class="fb" data-filter="sql">SQL</button>
+      <button class="fb" data-filter="backend">Backend / Apps</button>
+    </div>
+
+    <!-- ── CATEGORY: Data Analysis & BI ── -->
+    <div class="proj-category reveal">
+      <h3 class="cat-label"><i class="ph ph-chart-bar"></i> Data Analysis &amp; BI</h3>
+      <div class="pgrid">
+
+        <article class="pcard" data-tags="analysis powerbi sql python">
+          <div class="pcard-top">
+            <span class="pbadge pb-h">Featured</span>
+            <i class="ph ph-heart-straight"></i>
+          </div>
+          <h3 class="ptitle">Healthcare Data Migration & Analytics Pipeline</h3>
+          <p class="pdesc">Migrated 4,000 patient records from Excel into a normalized MySQL database (3NF). Built a Python ETL pipeline and a 3-page Power BI dashboard via DirectQuery — surfaced ₹27.7L in uncollected revenue with no prior visibility.</p>
+          <div class="pmetrics">
+            <div class="pm"><span class="pmn">₹27.7L</span><span class="pml">Uncollected revenue found</span></div>
+            <div class="pm"><span class="pmn">4,000</span><span class="pml">Records migrated</span></div>
+          </div>
+          <div class="ptech"><span>MySQL</span><span>Python</span><span>Power BI</span><span>DAX</span><span>ETL</span></div>
+          <div class="pfoot">
+            <a href="https://github.com/Sonusrj/Hospital-db-SQL-Migration-Dashboard" target="_blank" rel="noopener" class="plink">
+              <i class="ph ph-github-logo"></i> GitHub
+            </a>
+          </div>
+        </article>
+
+                <article class="pcard" data-tags="ml python analysis sql">
+          <div class="pcard-top">
+            <span class="pbadge pb-s">ML · Stats</span>
+            <i class="ph ph-trend-down"></i>
+          </div>
+          <h3 class="ptitle">SaaS Subscription Churn Signal System</h3>
+          <p class="pdesc">Identified $139K in churned MRR across 7,032 customers. Kaplan-Meier survival analysis pinpointed months 0–12 as the critical churn window. Logistic Regression + Random Forest (AUC 0.836) with SHAP for feature explainability.</p>
+          <div class="pmetrics">
+            <div class="pm"><span class="pmn">$139K</span><span class="pml">MRR risk flagged</span></div>
+            <div class="pm"><span class="pmn">AUC 0.836</span><span class="pml">Model score</span></div>
+          </div>
+          <div class="ptech"><span>PostgreSQL</span><span>Python</span><span>ML</span><span>Scikit-learn</span><span>SHAP</span><span>Power BI</span></div>
+          <div class="pfoot">
+            <a href="https://github.com/Sonusrj/SaaS_Churn_Signal_System" target="_blank" rel="noopener" class="plink">
+              <i class="ph ph-github-logo"></i> GitHub
+            </a>
+          </div>
+        </article>
+
+        <article class="pcard" data-tags="analysis python">
+          <div class="pcard-top">
+            <span class="pbadge pb-s">EDA · Stats</span>
+            <i class="ph ph-globe-hemisphere-west"></i>
+          </div>
+          <h3 class="ptitle">Global Development Intelligence</h3>
+          <p class="pdesc">Fetched 26 development indicators across 200+ countries (2016–2024) from the World Bank REST API. Handled 500+ pages of JSON pagination, modeled into a star schema. Key finding: water access predicts life expectancy more strongly than health spending (r ≈ 0.8).</p>
+          <div class="pmetrics">
+            <div class="pm"><span class="pmn">57,000+</span><span class="pml">Rows processed</span></div>
+            <div class="pm"><span class="pmn">200+</span><span class="pml">Countries analyzed</span></div>
+          </div>
+          <div class="ptech"><span>Python</span><span>REST API</span><span>Power BI</span><span>Star Schema</span><span>Seaborn</span></div>
+          <div class="pfoot">
+            <a href="https://github.com/Sonusrj/WorldBank-Development-Dashboard" target="_blank" rel="noopener" class="plink">
+              <i class="ph ph-github-logo"></i> GitHub
+            </a>
+          </div>
+        </article>
+
+        <article class="pcard" data-tags="analysis python sql">
+          <div class="pcard-top">
+            <span class="pbadge pb-s">EDA · Inferential</span>
+            <i class="ph ph-stethoscope"></i>
+          </div>
+          <h3 class="ptitle">Global Cancer Patient Inferential Case Study</h3>
+          <p class="pdesc">Analyzed 50,000+ global cancer patient records (10 countries, 2015–2024) using statistical hypothesis testing to validate relationships between risk factors — smoking, obesity, pollution — and cancer severity, treatment costs, and survival outcomes.</p>
+          <div class="pmetrics">
+            <div class="pm"><span class="pmn">50,000+</span><span class="pml">Patient records</span></div>
+            <div class="pm"><span class="pmn">10 countries</span><span class="pml">9-year dataset</span></div>
+          </div>
+          <div class="ptech"><span>Python</span><span>Pandas</span><span>SciPy</span><span>Seaborn</span><span>Jupyter</span></div>
+          <div class="pfoot">
+            <a href="https://github.com/Sonusrj/Global-Cancer-EDA-Inferential-Study" target="_blank" rel="noopener" class="plink">
+              <i class="ph ph-github-logo"></i> GitHub
+            </a>
+          </div>
+        </article>
+
+        <article class="pcard" data-tags="analysis sql">
+          <div class="pcard-top">
+            <span class="pbadge pb-h">SQL Case Study</span>
+            <i class="ph ph-magnifying-glass-plus"></i>
+          </div>
+          <h3 class="ptitle">Data Job Market SQL Case Study</h3>
+          <p class="pdesc">Advanced SQL analysis of the data job market — complex joins, CTEs, window functions, and aggregations to identify top-paying skills, most in-demand job titles, and hiring patterns for data analyst and data science roles.</p>
+          <div class="ptech"><span>SQL</span><span>PostgreSQL</span><span>CTEs</span><span>Window Functions</span></div>
+          <div class="pfoot">
+            <a href="https://github.com/Sonusrj/SQL_Job_market_case_study" target="_blank" rel="noopener" class="plink">
+              <i class="ph ph-github-logo"></i> GitHub
+            </a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+
+    <!-- ── CATEGORY: Machine Learning ── -->
+    <div class="proj-category reveal">
+      <h3 class="cat-label"><i class="ph ph-brain"></i> Machine Learning</h3>
+      <div class="pgrid">
+
+        <article class="pcard" data-tags="ml python">
+  <div class="pcard-top">
+    <span class="pbadge pb-g">ML · Flask</span>
+    <i class="ph ph-house"></i>
+  </div>
+  <h3 class="ptitle">Pune House Price Prediction</h3>
+  <p class="pdesc">Flask web app where users input BHK count, area, bathrooms, and balconies — a Linear Regression model returns a predicted Pune house price instantly. Includes EDA, feature engineering, and a clean form-based front-end.</p>
+  <div class="ptech"><span>Python</span><span>Flask</span><span>Scikit-learn</span><span>Pandas</span><span>HTML/CSS</span></div>
+  <div class="pfoot">
+    <a href="https://github.com/Sonusrj/PuneHousePrice-Prediction" target="_blank" rel="noopener" class="plink">
+      <i class="ph ph-github-logo"></i> GitHub
+    </a>
+  </div>
+</article>
+
+<article class="pcard" data-tags="analysis powerbi sql">
+  <div class="pcard-top">
+    <span class="pbadge pb-g">Power BI</span>
+    <i class="ph ph-credit-card"></i>
+  </div>
+  <h3 class="ptitle">Credit Card Performance Dashboard</h3>
+  <p class="pdesc">Real-time Power BI dashboard monitoring weekly credit card KPIs — transaction volumes, credit utilization rates, delinquency tracking, and customer demographic insights. SQL queries integrate customer, transaction, and address data sources.</p>
+  <div class="pmetrics">
+    <div class="pm"><span class="pmn">Weekly</span><span class="pml">KPI refresh cycle</span></div>
+    <div class="pm"><span class="pmn">3 sources</span><span class="pml">Integrated via SQL</span></div>
+  </div>
+  <div class="ptech"><span>Power BI</span><span>SQL</span><span>DAX</span><span>CSV Data Sources</span></div>
+  <div class="pfoot">
+    <a href="https://github.com/Sonusrj/CreditCard-Performance-Dashboard" target="_blank" rel="noopener" class="plink">
+      <i class="ph ph-github-logo"></i> GitHub
+    </a>
+  </div>
+</article>
+
+        <article class="pcard" data-tags="ml python">
+          <div class="pcard-top">
+            <span class="pbadge pb-i">ML · Flask</span>
+            <i class="ph ph-moon"></i>
+          </div>
+          <h3 class="ptitle">Sleep Disorder Detection</h3>
+          <p class="pdesc">ML web app — users enter sleep patterns and symptoms, the model detects potential sleep disorders (apnea, insomnia) and returns instant results. Built end-to-end from EDA and feature engineering through to Flask deployment.</p>
+          <div class="ptech"><span>Python</span><span>Flask</span><span>Scikit-learn</span><span>Pandas</span><span>Jupyter</span></div>
+          <div class="pfoot">
+            <a href="https://github.com/Sonusrj/Sleep-Disorder-Detection" target="_blank" rel="noopener" class="plink">
+              <i class="ph ph-github-logo"></i> GitHub
+            </a>
+          </div>
+        </article>
+
+        <article class="pcard" data-tags="sql python analysis">
+          <div class="pcard-top">
+            <span class="pbadge pb-i">SQL · App</span>
+            <i class="ph ph-package"></i>
+          </div>
+          <h3 class="ptitle">SQL-Powered Inventory Management Platform</h3>
+          <p class="pdesc">MySQL database with stored procedures and a unified view consolidating shipment receipts and stock changes. Streamlit front-end with 6 live KPI indicators — operations staff manage inventory without writing a single SQL query.</p>
+          <div class="pmetrics">
+            <div class="pm"><span class="pmn">6 KPIs</span><span class="pml">Live metrics</span></div>
+            <div class="pm"><span class="pmn">0 SQL</span><span class="pml">Required by end users</span></div>
+          </div>
+          <div class="ptech"><span>MySQL</span><span>Python</span><span>Streamlit</span><span>Stored Procedures</span></div>
+          <div class="pfoot">
+            <a href="https://github.com/Sonusrj" target="_blank" rel="noopener" class="plink">
+              <i class="ph ph-github-logo"></i> GitHub
+            </a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+
+    <!-- ── CATEGORY: Backend & Apps ── -->
+    <div class="proj-category reveal">
+      <h3 class="cat-label"><i class="ph ph-code"></i> Backend Development</h3>
+      <div class="pgrid">
+
+        <article class="pcard" data-tags="backend python">
+          <div class="pcard-top">
+            <span class="pbadge pb-g">Django</span>
+            <i class="ph ph-car"></i>
+          </div>
+          <h3 class="ptitle">CarSellBuy Platform</h3>
+          <p class="pdesc">Full-stack Django marketplace — users create profiles, list cars with details (price, model, year), browse listings, and buy/sell vehicles. Secure authentication, sidebar navigation, responsive Bootstrap front-end.</p>
+          <div class="ptech"><span>Django</span><span>Python</span><span>Bootstrap 5</span><span>SQLite</span><span>HTML/CSS</span></div>
+          <div class="pfoot">
+            <a href="https://github.com/Sonusrj/CarSellBuy_platform" target="_blank" rel="noopener" class="plink">
+              <i class="ph ph-github-logo"></i> GitHub
+            </a>
+          </div>
+        </article>
+
+        <article class="pcard" data-tags="backend python">
+          <div class="pcard-top">
+            <span class="pbadge pb-s">Django</span>
+            <i class="ph ph-chat-circle-text"></i>
+          </div>
+          <h3 class="ptitle">Tpost — Social Media App</h3>
+          <p class="pdesc">Twitter-like Django app — users create accounts, post short messages, and manage their feed. Core CRUD functionality with user authentication and content management. Clean, minimal front-end.</p>
+          <div class="ptech"><span>Django</span><span>Python</span><span>HTML/CSS</span><span>SQLite</span></div>
+          <div class="pfoot">
+            <a href="https://github.com/Sonusrj/Tpost-tweet-app" target="_blank" rel="noopener" class="plink">
+              <i class="ph ph-github-logo"></i> GitHub
+            </a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+
+    <div class="pgit-cta reveal">
+      <a href="https://github.com/Sonusrj" target="_blank" rel="noopener" class="btn-ghost">
+        <i class="ph ph-github-logo"></i> View all on GitHub
+      </a>
+    </div>
+
+  </div>
+</section>
+
+<!-- ══════════════════════ EXPERIENCE ══════════════════════ -->
+<section id="experience">
+  <div class="container">
+    <span class="eyebrow reveal">Experience</span>
+    <h2 class="sec-title reveal rd1">Work history</h2>
+
+    <div class="timeline">
+      <div class="tli reveal">
+        <div class="tldot"></div>
+        <div class="tlcard">
+          <div class="tlcard-top">
+            <div>
+              <div class="tl-role">Case Process Executive — Data Operations</div>
+              <div class="tl-co">AmInfoweb · Pune, IN</div>
+            </div>
+            <span class="tl-date">Nov 2024 – Jan 2026</span>
+          </div>
+          <ul class="tl-pts">
+            <li>Reviewed and validated 100+ medical and billing records daily in Salesforce — patient details, dates of service, certification status, HIPAA and subpoena compliance — before submission to US client teams</li>
+            <li>Managed payment creation workflows where errors triggered direct financial escalation; precision was non-negotiable on every transaction</li>
+            <li>Maintained a daily Excel productivity tracker against company KPIs</li>
+          </ul>
+          <div class="tl-chips">
+            <span>Salesforce</span><span>HIPAA</span><span>Data Validation</span><span>Excel</span><span>Healthcare Ops</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="tli reveal rd1">
+        <div class="tldot"></div>
+        <div class="tlcard">
+          <div class="tlcard-top">
+            <div>
+              <div class="tl-role">Python Developer Intern (Part-Time)</div>
+              <div class="tl-co">Zapuza Technologies · Remote</div>
+            </div>
+            <span class="tl-date">Nov 2024 – Apr 2025</span>
+          </div>
+          <ul class="tl-pts">
+            <li>Built backend features for HR management and inventory systems using Django for a B2B industrial electronics client across Agile/JIRA sprint cycles</li>
+            <li>Designed REST API endpoints and relational database schemas; implemented front-end components in JavaScript, HTML, and CSS</li>
+            <li>Code quality enforced via Git and SonarQube; contributed to 90%+ project completion across sprints</li>
+          </ul>
+          <div class="tl-chips">
+            <span>Python</span><span>Django</span><span>REST APIs</span><span>Git</span><span>Agile</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="tli reveal rd2">
+        <div class="tldot"></div>
+        <div class="tlcard">
+          <div class="tlcard-top">
+            <div>
+              <div class="tl-role">Data Analytics Intern</div>
+              <div class="tl-co">IBM SkillBuild / CSRBOX · Remote</div>
+            </div>
+            <span class="tl-date">Jun 2024 – Aug 2024</span>
+          </div>
+          <ul class="tl-pts">
+            <li>Completed structured analytics program — data analysis, statistical methods, visualization, and predictive modeling</li>
+            <li>Built Sleep Disorder Detection web app: EDA, feature engineering, ML classification, Flask deployment</li>
+            <li>Earned IBM Data Fundamentals digital badge</li>
+          </ul>
+          <div class="tl-chips">
+            <span>Python</span><span>Flask</span><span>Machine Learning</span><span>EDA</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="certs-block reveal">
+      <div class="certs-head">Certifications</div>
+      <div class="certs-grid">
+        <div class="cert"><i class="ph ph-certificate"></i>Data Analysis with Python — IBM / Coursera</div>
+        <div class="cert"><i class="ph ph-certificate"></i>Data Science Masters Bootcamp — PW Skills</div>
+        <div class="cert"><i class="ph ph-certificate"></i>CADP Job Simulation — JPMorgan Chase / Forage</div>
+        <div class="cert"><i class="ph ph-certificate"></i>IBM Data Fundamentals — Digital Badge</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════ CONTACT ══════════════════════ -->
+<section id="contact">
+  <div class="container">
+    <span class="eyebrow reveal">Contact</span>
+    <h2 class="sec-title reveal rd1">Let's talk.</h2>
+    <div class="contact-layout">
+      <div class="contact-left reveal">
+        <p class="contact-blurb">
+          I'm looking for Data Analyst, Business Analyst, or related roles in Pune — open to hybrid and remote as well. If something fits or you just want to talk data, reach out directly.
+        </p>
+        <div class="channels">
+          <a href="mailto:sonusaroj02010@gmail.com" class="ch">
+            <i class="ph ph-envelope-simple"></i>
+            <div><strong>Email</strong><span>sonusaroj02010@gmail.com</span></div>
+          </a>
+          <a href="https://www.linkedin.com/in/sonu-saroj-0459b9243/" target="_blank" rel="noopener" class="ch">
+            <i class="ph ph-linkedin-logo"></i>
+            <div><strong>LinkedIn</strong><span>linkedin.com/in/sonu-saroj-0459b9243</span></div>
+          </a>
+          <a href="https://github.com/Sonusrj" target="_blank" rel="noopener" class="ch">
+            <i class="ph ph-github-logo"></i>
+            <div><strong>GitHub</strong><span>github.com/Sonusrj</span></div>
+          </a>
+        </div>
+      </div>
+
+      <div class="contact-right reveal rd2">
+        <a href="assets/Sonu_Saroj_Resume.pdf" download class="res-card">
+          <div class="res-inner">
+            <i class="ph ph-file-pdf"></i>
+            <div><strong>Download Resume</strong><span>PDF · Updated 2025</span></div>
+            <i class="ph ph-download-simple res-arrow"></i>
+          </div>
+        </a>
+        <div class="cmeta">
+          <div class="cmr"><i class="ph ph-map-pin"></i> Pune, Maharashtra, India</div>
+          <div class="cmr"><i class="ph ph-briefcase"></i> Open to full-time · Hybrid · Remote</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-in">
+    <span class="fn">Sonu Saroj</span>
+    <span class="fc" id="footerCopy">Pune, India</span>
+    <div class="fsoc">
+      <a href="https://github.com/Sonusrj" target="_blank" rel="noopener" aria-label="GitHub"><i class="ph ph-github-logo"></i></a>
+      <a href="https://www.linkedin.com/in/sonu-saroj-0459b9243/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="ph ph-linkedin-logo"></i></a>
+      <a href="mailto:sonusaroj02010@gmail.com" aria-label="Email"><i class="ph ph-envelope-simple"></i></a>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>
