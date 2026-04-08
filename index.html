@@ -213,7 +213,6 @@
 </section>
 
 <!-- ══════════════════════ PROJECTS ══════════════════════ -->
-<!-- TASK 5: -->
 <section id="projects">
   <div class="container">
     <span class="eyebrow reveal">Projects</span>
@@ -225,221 +224,243 @@
       <button class="fb" data-filter="ml">Machine Learning</button>
       <button class="fb" data-filter="powerbi">Power BI</button>
       <button class="fb" data-filter="sql">SQL</button>
-      <button class="fb" data-filter="backend">Backend / Apps</button>
+      <button class="fb" data-filter="flask">Flask</button>
+      <button class="fb" data-filter="django">Django</button>
     </div>
 
-    <!-- ── CATEGORY: Data Analysis & BI ── -->
-    <div class="proj-category reveal">
-      <h3 class="cat-label"><i class="ph ph-chart-bar"></i> Data Analysis &amp; BI</h3>
-      <div class="pgrid">
-
-        <article class="pcard" data-tags="analysis powerbi sql python">
-          <div class="pcard-top">
-            <span class="pbadge pb-h">Featured</span>
-            <i class="ph ph-heart-straight"></i>
-          </div>
-          <h3 class="ptitle">Healthcare Data Migration & Analytics Pipeline</h3>
-          <p class="pdesc">Migrated 4,000 patient records from Excel into a normalized MySQL database (3NF). Built a Python ETL pipeline and a 3-page Power BI dashboard via DirectQuery — surfaced ₹27.7L in uncollected revenue with no prior visibility.</p>
-          <div class="pmetrics">
-            <div class="pm"><span class="pmn">₹27.7L</span><span class="pml">Uncollected revenue found</span></div>
-            <div class="pm"><span class="pmn">4,000</span><span class="pml">Records migrated</span></div>
-          </div>
-          <div class="ptech"><span>MySQL</span><span>Python</span><span>Power BI</span><span>DAX</span><span>ETL</span></div>
-          <div class="pfoot">
-            <a href="https://github.com/Sonusrj/Hospital-db-SQL-Migration-Dashboard" target="_blank" rel="noopener" class="plink">
-              <i class="ph ph-github-logo"></i> GitHub
-            </a>
-          </div>
-        </article>
-
-                <article class="pcard" data-tags="ml python analysis sql">
-          <div class="pcard-top">
-            <span class="pbadge pb-s">ML · Stats</span>
-            <i class="ph ph-trend-down"></i>
-          </div>
-          <h3 class="ptitle">SaaS Subscription Churn Signal System</h3>
-          <p class="pdesc">Identified $139K in churned MRR across 7,032 customers. Kaplan-Meier survival analysis pinpointed months 0–12 as the critical churn window. Logistic Regression + Random Forest (AUC 0.836) with SHAP for feature explainability.</p>
-          <div class="pmetrics">
-            <div class="pm"><span class="pmn">$139K</span><span class="pml">MRR risk flagged</span></div>
-            <div class="pm"><span class="pmn">AUC 0.836</span><span class="pml">Model score</span></div>
-          </div>
-          <div class="ptech"><span>PostgreSQL</span><span>Python</span><span>ML</span><span>Scikit-learn</span><span>SHAP</span><span>Power BI</span></div>
-          <div class="pfoot">
-            <a href="https://github.com/Sonusrj/SaaS_Churn_Signal_System" target="_blank" rel="noopener" class="plink">
-              <i class="ph ph-github-logo"></i> GitHub
-            </a>
-          </div>
-        </article>
-
-        <article class="pcard" data-tags="analysis python">
-          <div class="pcard-top">
-            <span class="pbadge pb-s">EDA · Stats</span>
-            <i class="ph ph-globe-hemisphere-west"></i>
-          </div>
-          <h3 class="ptitle">Global Development Intelligence</h3>
-          <p class="pdesc">Fetched 26 development indicators across 200+ countries (2016–2024) from the World Bank REST API. Handled 500+ pages of JSON pagination, modeled into a star schema. Key finding: water access predicts life expectancy more strongly than health spending (r ≈ 0.8).</p>
-          <div class="pmetrics">
-            <div class="pm"><span class="pmn">57,000+</span><span class="pml">Rows processed</span></div>
-            <div class="pm"><span class="pmn">200+</span><span class="pml">Countries analyzed</span></div>
-          </div>
-          <div class="ptech"><span>Python</span><span>REST API</span><span>Power BI</span><span>Star Schema</span><span>Seaborn</span></div>
-          <div class="pfoot">
-            <a href="https://github.com/Sonusrj/WorldBank-Development-Dashboard" target="_blank" rel="noopener" class="plink">
-              <i class="ph ph-github-logo"></i> GitHub
-            </a>
-          </div>
-        </article>
-
-        <article class="pcard" data-tags="analysis python sql">
-          <div class="pcard-top">
-            <span class="pbadge pb-s">EDA · Inferential</span>
-            <i class="ph ph-stethoscope"></i>
-          </div>
-          <h3 class="ptitle">Global Cancer Patient Inferential Case Study</h3>
-          <p class="pdesc">Analyzed 50,000+ global cancer patient records (10 countries, 2015–2024) using statistical hypothesis testing to validate relationships between risk factors — smoking, obesity, pollution — and cancer severity, treatment costs, and survival outcomes.</p>
-          <div class="pmetrics">
-            <div class="pm"><span class="pmn">50,000+</span><span class="pml">Patient records</span></div>
-            <div class="pm"><span class="pmn">10 countries</span><span class="pml">9-year dataset</span></div>
-          </div>
-          <div class="ptech"><span>Python</span><span>Pandas</span><span>SciPy</span><span>Seaborn</span><span>Jupyter</span></div>
-          <div class="pfoot">
-            <a href="https://github.com/Sonusrj/Global-Cancer-EDA-Inferential-Study" target="_blank" rel="noopener" class="plink">
-              <i class="ph ph-github-logo"></i> GitHub
-            </a>
-          </div>
-        </article>
-
-        <article class="pcard" data-tags="analysis sql">
-          <div class="pcard-top">
-            <span class="pbadge pb-h">SQL Case Study</span>
-            <i class="ph ph-magnifying-glass-plus"></i>
-          </div>
-          <h3 class="ptitle">Data Job Market SQL Case Study</h3>
-          <p class="pdesc">Advanced SQL analysis of the data job market — complex joins, CTEs, window functions, and aggregations to identify top-paying skills, most in-demand job titles, and hiring patterns for data analyst and data science roles.</p>
-          <div class="ptech"><span>SQL</span><span>PostgreSQL</span><span>CTEs</span><span>Window Functions</span></div>
-          <div class="pfoot">
-            <a href="https://github.com/Sonusrj/SQL_Job_market_case_study" target="_blank" rel="noopener" class="plink">
-              <i class="ph ph-github-logo"></i> GitHub
-            </a>
-          </div>
-        </article>
-
-      </div>
+    <div id="projectPool" class="reveal rd1">
+      <!-- Injected by JS into #projectsOutput -->
     </div>
 
-    <!-- ── CATEGORY: Machine Learning ── -->
-    <div class="proj-category reveal">
-      <h3 class="cat-label"><i class="ph ph-brain"></i> Machine Learning</h3>
-      <div class="pgrid">
+    <!-- JS renders into this container -->
+    <div id="projectsOutput"></div>
 
-        <article class="pcard" data-tags="ml python">
-  <div class="pcard-top">
-    <span class="pbadge pb-g">ML · Flask</span>
-    <i class="ph ph-house"></i>
-  </div>
-  <h3 class="ptitle">Pune House Price Prediction</h3>
-  <p class="pdesc">Flask web app where users input BHK count, area, bathrooms, and balconies — a Linear Regression model returns a predicted Pune house price instantly. Includes EDA, feature engineering, and a clean form-based front-end.</p>
-  <div class="ptech"><span>Python</span><span>Flask</span><span>Scikit-learn</span><span>Pandas</span><span>HTML/CSS</span></div>
-  <div class="pfoot">
-    <a href="https://github.com/Sonusrj/PuneHousePrice-Prediction" target="_blank" rel="noopener" class="plink">
-      <i class="ph ph-github-logo"></i> GitHub
-    </a>
-  </div>
-</article>
+    <!-- Card templates (hidden, cloned by JS) -->
+    <template id="tpl-projects">
 
-<article class="pcard" data-tags="analysis powerbi sql">
-  <div class="pcard-top">
-    <span class="pbadge pb-g">Power BI</span>
-    <i class="ph ph-credit-card"></i>
-  </div>
-  <h3 class="ptitle">Credit Card Performance Dashboard</h3>
-  <p class="pdesc">Real-time Power BI dashboard monitoring weekly credit card KPIs — transaction volumes, credit utilization rates, delinquency tracking, and customer demographic insights. SQL queries integrate customer, transaction, and address data sources.</p>
-  <div class="pmetrics">
-    <div class="pm"><span class="pmn">Weekly</span><span class="pml">KPI refresh cycle</span></div>
-    <div class="pm"><span class="pmn">3 sources</span><span class="pml">Integrated via SQL</span></div>
-  </div>
-  <div class="ptech"><span>Power BI</span><span>SQL</span><span>DAX</span><span>CSV Data Sources</span></div>
-  <div class="pfoot">
-    <a href="https://github.com/Sonusrj/CreditCard-Performance-Dashboard" target="_blank" rel="noopener" class="plink">
-      <i class="ph ph-github-logo"></i> GitHub
-    </a>
-  </div>
-</article>
+      <article class="pcard"
+        data-order="1"
+        data-tags="analysis powerbi sql python"
+        data-cat="Featured DA Projects">
+        <div class="pcard-top">
+          <span class="pbadge pb-h">Featured</span>
+          <i class="ph ph-heart-straight"></i>
+        </div>
+        <h3 class="ptitle">Healthcare Data Migration &amp; Analytics Pipeline</h3>
+        <p class="pdesc">Migrated 4,000 patient records from Excel into a normalized MySQL database (3NF). Built a Python ETL pipeline and a 3-page Power BI dashboard via DirectQuery — surfaced ₹27.7L in uncollected revenue with no prior visibility.</p>
+        <div class="pmetrics">
+          <div class="pm"><span class="pmn">₹27.7L</span><span class="pml">Uncollected revenue found</span></div>
+          <div class="pm"><span class="pmn">4,000</span><span class="pml">Records migrated</span></div>
+        </div>
+        <div class="ptech"><span>MySQL</span><span>Python</span><span>Power BI</span><span>DAX</span><span>ETL</span></div>
+        <div class="pfoot">
+          <a href="https://github.com/Sonusrj/Hospital-db-SQL-Migration-Dashboard" target="_blank" rel="noopener" class="plink">
+            <i class="ph ph-github-logo"></i> GitHub
+          </a>
+        </div>
+      </article>
 
-        <article class="pcard" data-tags="ml python">
-          <div class="pcard-top">
-            <span class="pbadge pb-i">ML · Flask</span>
-            <i class="ph ph-moon"></i>
-          </div>
-          <h3 class="ptitle">Sleep Disorder Detection</h3>
-          <p class="pdesc">ML web app — users enter sleep patterns and symptoms, the model detects potential sleep disorders (apnea, insomnia) and returns instant results. Built end-to-end from EDA and feature engineering through to Flask deployment.</p>
-          <div class="ptech"><span>Python</span><span>Flask</span><span>Scikit-learn</span><span>Pandas</span><span>Jupyter</span></div>
-          <div class="pfoot">
-            <a href="https://github.com/Sonusrj/Sleep-Disorder-Detection" target="_blank" rel="noopener" class="plink">
-              <i class="ph ph-github-logo"></i> GitHub
-            </a>
-          </div>
-        </article>
+      <article class="pcard"
+        data-order="2"
+        data-tags="ml analysis sql python powerbi"
+        data-cat="Featured DA Projects">
+        <div class="pcard-top">
+          <span class="pbadge pb-s">ML · Stats</span>
+          <i class="ph ph-trend-down"></i>
+        </div>
+        <h3 class="ptitle">SaaS Subscription Churn Signal System</h3>
+        <p class="pdesc">Identified $139K in churned MRR across 7,032 customers. Kaplan-Meier survival analysis pinpointed months 0–12 as the critical churn window. Logistic Regression + Random Forest (AUC 0.836) with SHAP for feature explainability. Results surfaced in a live Power BI risk dashboard.</p>
+        <div class="pmetrics">
+          <div class="pm"><span class="pmn">$139K</span><span class="pml">MRR risk flagged</span></div>
+          <div class="pm"><span class="pmn">AUC 0.836</span><span class="pml">Model score</span></div>
+        </div>
+        <div class="ptech"><span>PostgreSQL</span><span>Python</span><span>Scikit-learn</span><span>SHAP</span><span>Power BI</span></div>
+        <div class="pfoot">
+          <a href="https://github.com/Sonusrj/SaaS_Churn_Signal_System" target="_blank" rel="noopener" class="plink">
+            <i class="ph ph-github-logo"></i> GitHub
+          </a>
+        </div>
+      </article>
 
-        <article class="pcard" data-tags="sql python analysis">
-          <div class="pcard-top">
-            <span class="pbadge pb-i">SQL · App</span>
-            <i class="ph ph-package"></i>
-          </div>
-          <h3 class="ptitle">SQL-Powered Inventory Management Platform</h3>
-          <p class="pdesc">MySQL database with stored procedures and a unified view consolidating shipment receipts and stock changes. Streamlit front-end with 6 live KPI indicators — operations staff manage inventory without writing a single SQL query.</p>
-          <div class="pmetrics">
-            <div class="pm"><span class="pmn">6 KPIs</span><span class="pml">Live metrics</span></div>
-            <div class="pm"><span class="pmn">0 SQL</span><span class="pml">Required by end users</span></div>
-          </div>
-          <div class="ptech"><span>MySQL</span><span>Python</span><span>Streamlit</span><span>Stored Procedures</span></div>
-          <div class="pfoot">
-            <a href="https://github.com/Sonusrj" target="_blank" rel="noopener" class="plink">
-              <i class="ph ph-github-logo"></i> GitHub
-            </a>
-          </div>
-        </article>
+      <article class="pcard"
+        data-order="3"
+        data-tags="analysis python powerbi sql"
+        data-cat="Featured DA Projects">
+        <div class="pcard-top">
+          <span class="pbadge pb-s">EDA · API</span>
+          <i class="ph ph-globe-hemisphere-west"></i>
+        </div>
+        <h3 class="ptitle">Global Development Intelligence</h3>
+        <p class="pdesc">Fetched 26 development indicators across 200+ countries (2016–2024) from the World Bank REST API. Handled 500+ pages of JSON pagination, modeled into a star schema, built an interactive Power BI dashboard. Water access predicts life expectancy more strongly than health spending (r ≈ 0.8).</p>
+        <div class="pmetrics">
+          <div class="pm"><span class="pmn">57,000+</span><span class="pml">Rows processed</span></div>
+          <div class="pm"><span class="pmn">200+</span><span class="pml">Countries analyzed</span></div>
+        </div>
+        <div class="ptech"><span>Python</span><span>REST API</span><span>Power BI</span><span>Star Schema</span><span>Seaborn</span></div>
+        <div class="pfoot">
+          <a href="https://github.com/Sonusrj/WorldBank-Development-Dashboard" target="_blank" rel="noopener" class="plink">
+            <i class="ph ph-github-logo"></i> GitHub
+          </a>
+        </div>
+      </article>
 
-      </div>
-    </div>
+      <article class="pcard"
+        data-order="4"
+        data-tags="sql python analysis"
+        data-cat="Featured DA Projects">
+        <div class="pcard-top">
+          <span class="pbadge pb-i">SQL · App</span>
+          <i class="ph ph-package"></i>
+        </div>
+        <h3 class="ptitle">SQL-Powered Inventory Management Platform</h3>
+        <p class="pdesc">MySQL database with stored procedures and a unified view consolidating shipment receipts and stock changes. Streamlit front-end with 6 live KPI indicators — operations staff manage inventory without writing a single SQL query.</p>
+        <div class="pmetrics">
+          <div class="pm"><span class="pmn">6 KPIs</span><span class="pml">Live metrics</span></div>
+          <div class="pm"><span class="pmn">0 SQL</span><span class="pml">Required by end users</span></div>
+        </div>
+        <div class="ptech"><span>MySQL</span><span>Python</span><span>Streamlit</span><span>Stored Procedures</span></div>
+        <div class="pfoot">
+          <a href="https://github.com/Sonusrj/Python-MySQL-Inventory-Platform" target="_blank" rel="noopener" class="plink">
+            <i class="ph ph-github-logo"></i> GitHub
+          </a>
+        </div>
+      </article>
 
-    <!-- ── CATEGORY: Backend & Apps ── -->
-    <div class="proj-category reveal">
-      <h3 class="cat-label"><i class="ph ph-code"></i> Backend Development</h3>
-      <div class="pgrid">
+      <article class="pcard"
+        data-order="5"
+        data-tags="analysis python sql"
+        data-cat="Featured DA Projects">
+        <div class="pcard-top">
+          <span class="pbadge pb-s">EDA · Inferential</span>
+          <i class="ph ph-stethoscope"></i>
+        </div>
+        <h3 class="ptitle">Global Cancer Patient Inferential Case Study</h3>
+        <p class="pdesc">Analyzed 50,000+ global cancer patient records (10 countries, 2015–2024) using statistical hypothesis testing to validate relationships between risk factors — smoking, obesity, pollution — and cancer severity, treatment costs, and survival outcomes.</p>
+        <div class="pmetrics">
+          <div class="pm"><span class="pmn">50,000+</span><span class="pml">Patient records</span></div>
+          <div class="pm"><span class="pmn">10 countries</span><span class="pml">9-year dataset</span></div>
+        </div>
+        <div class="ptech"><span>Python</span><span>Pandas</span><span>SciPy</span><span>Seaborn</span><span>Jupyter</span></div>
+        <div class="pfoot">
+          <a href="https://github.com/Sonusrj/Global-Cancer-EDA-Inferential-Study" target="_blank" rel="noopener" class="plink">
+            <i class="ph ph-github-logo"></i> GitHub
+          </a>
+        </div>
+      </article>
 
-        <article class="pcard" data-tags="backend python">
-          <div class="pcard-top">
-            <span class="pbadge pb-g">Django</span>
-            <i class="ph ph-car"></i>
-          </div>
-          <h3 class="ptitle">CarSellBuy Platform</h3>
-          <p class="pdesc">Full-stack Django marketplace — users create profiles, list cars with details (price, model, year), browse listings, and buy/sell vehicles. Secure authentication, sidebar navigation, responsive Bootstrap front-end.</p>
-          <div class="ptech"><span>Django</span><span>Python</span><span>Bootstrap 5</span><span>SQLite</span><span>HTML/CSS</span></div>
-          <div class="pfoot">
-            <a href="https://github.com/Sonusrj/CarSellBuy_platform" target="_blank" rel="noopener" class="plink">
-              <i class="ph ph-github-logo"></i> GitHub
-            </a>
-          </div>
-        </article>
+      <article class="pcard"
+        data-order="6"
+        data-tags="analysis powerbi sql"
+        data-cat="Data Analysis &amp; BI">
+        <div class="pcard-top">
+          <span class="pbadge pb-g">Power BI</span>
+          <i class="ph ph-credit-card"></i>
+        </div>
+        <h3 class="ptitle">Credit Card Performance Dashboard</h3>
+        <p class="pdesc">Real-time Power BI dashboard monitoring weekly credit card KPIs — transaction volumes, credit utilization rates, delinquency tracking, and customer demographic insights. SQL queries integrate customer, transaction, and address data sources.</p>
+        <div class="pmetrics">
+          <div class="pm"><span class="pmn">Weekly</span><span class="pml">KPI refresh cycle</span></div>
+          <div class="pm"><span class="pmn">3 sources</span><span class="pml">Integrated via SQL</span></div>
+        </div>
+        <div class="ptech"><span>Power BI</span><span>SQL</span><span>DAX</span><span>CSV Data Sources</span></div>
+        <div class="pfoot">
+          <a href="https://github.com/Sonusrj/CreditCard-Performance-Dashboard" target="_blank" rel="noopener" class="plink">
+            <i class="ph ph-github-logo"></i> GitHub
+          </a>
+        </div>
+      </article>
 
-        <article class="pcard" data-tags="backend python">
-          <div class="pcard-top">
-            <span class="pbadge pb-s">Django</span>
-            <i class="ph ph-chat-circle-text"></i>
-          </div>
-          <h3 class="ptitle">Tpost — Social Media App</h3>
-          <p class="pdesc">Twitter-like Django app — users create accounts, post short messages, and manage their feed. Core CRUD functionality with user authentication and content management. Clean, minimal front-end.</p>
-          <div class="ptech"><span>Django</span><span>Python</span><span>HTML/CSS</span><span>SQLite</span></div>
-          <div class="pfoot">
-            <a href="https://github.com/Sonusrj/Tpost-tweet-app" target="_blank" rel="noopener" class="plink">
-              <i class="ph ph-github-logo"></i> GitHub
-            </a>
-          </div>
-        </article>
+      <article class="pcard"
+        data-order="7"
+        data-tags="analysis sql"
+        data-cat="Data Analysis &amp; BI">
+        <div class="pcard-top">
+          <span class="pbadge pb-h">SQL Case Study</span>
+          <i class="ph ph-magnifying-glass-plus"></i>
+        </div>
+        <h3 class="ptitle">Data Job Market SQL Case Study</h3>
+        <p class="pdesc">Advanced SQL analysis of the data job market — complex joins, CTEs, window functions, and aggregations to identify top-paying skills, most in-demand job titles, and hiring patterns for data analyst and data science roles.</p>
+        <div class="ptech"><span>SQL</span><span>PostgreSQL</span><span>CTEs</span><span>Window Functions</span></div>
+        <div class="pfoot">
+          <a href="https://github.com/Sonusrj/SQL_Job_market_case_study" target="_blank" rel="noopener" class="plink">
+            <i class="ph ph-github-logo"></i> GitHub
+          </a>
+        </div>
+      </article>
 
-      </div>
-    </div>
+      <article class="pcard"
+        data-order="8"
+        data-tags="ml python flask"
+        data-cat="Machine Learning">
+        <div class="pcard-top">
+          <span class="pbadge pb-g">ML · Flask</span>
+          <i class="ph ph-house"></i>
+        </div>
+        <h3 class="ptitle">Pune House Price Prediction</h3>
+        <p class="pdesc">Flask web app where users input BHK count, area, bathrooms, and balconies — a Linear Regression model returns a predicted Pune house price instantly. Includes EDA, feature engineering, and a clean form-based front-end.</p>
+        <div class="ptech"><span>Python</span><span>Flask</span><span>Scikit-learn</span><span>Pandas</span><span>HTML/CSS</span></div>
+        <div class="pfoot">
+          <a href="https://github.com/Sonusrj/PuneHousePrice-Prediction" target="_blank" rel="noopener" class="plink">
+            <i class="ph ph-github-logo"></i> GitHub
+          </a>
+        </div>
+      </article>
+
+      <article class="pcard"
+        data-order="9"
+        data-tags="ml python flask"
+        data-cat="Machine Learning">
+        <div class="pcard-top">
+          <span class="pbadge pb-i">ML · Flask</span>
+          <i class="ph ph-moon"></i>
+        </div>
+        <h3 class="ptitle">Sleep Disorder Detection</h3>
+        <p class="pdesc">ML web app — users enter sleep patterns and symptoms, the model detects potential sleep disorders (apnea, insomnia) and returns instant results. Built end-to-end from EDA and feature engineering through to Flask deployment.</p>
+        <div class="ptech"><span>Python</span><span>Flask</span><span>Scikit-learn</span><span>Pandas</span><span>Jupyter</span></div>
+        <div class="pfoot">
+          <a href="https://github.com/Sonusrj/Sleep-Disorder-Detection" target="_blank" rel="noopener" class="plink">
+            <i class="ph ph-github-logo"></i> GitHub
+          </a>
+        </div>
+      </article>
+
+      <article class="pcard"
+        data-order="10"
+        data-tags="backend python django"
+        data-cat="Backend Development">
+        <div class="pcard-top">
+          <span class="pbadge pb-g">Django</span>
+          <i class="ph ph-car"></i>
+        </div>
+        <h3 class="ptitle">CarSellBuy Platform</h3>
+        <p class="pdesc">Full-stack Django marketplace — users create profiles, list cars with details (price, model, year), browse listings, and buy/sell vehicles. Secure authentication, sidebar navigation, responsive Bootstrap front-end.</p>
+        <div class="ptech"><span>Django</span><span>Python</span><span>Bootstrap 5</span><span>SQLite</span><span>HTML/CSS</span></div>
+        <div class="pfoot">
+          <a href="https://github.com/Sonusrj/CarSellBuy_platform" target="_blank" rel="noopener" class="plink">
+            <i class="ph ph-github-logo"></i> GitHub
+          </a>
+        </div>
+      </article>
+
+      <article class="pcard"
+        data-order="11"
+        data-tags="backend python django"
+        data-cat="Backend Development">
+        <div class="pcard-top">
+          <span class="pbadge pb-s">Django</span>
+          <i class="ph ph-chat-circle-text"></i>
+        </div>
+        <h3 class="ptitle">Tpost — Social Media App</h3>
+        <p class="pdesc">Twitter-like Django app — users create accounts, post short messages, and manage their feed. Core CRUD functionality with user authentication and content management.</p>
+        <div class="ptech"><span>Django</span><span>Python</span><span>HTML/CSS</span><span>SQLite</span></div>
+        <div class="pfoot">
+          <a href="https://github.com/Sonusrj/Tpost-tweet-app" target="_blank" rel="noopener" class="plink">
+            <i class="ph ph-github-logo"></i> GitHub
+          </a>
+        </div>
+      </article>
+
+    </template>
 
     <div class="pgit-cta reveal">
       <a href="https://github.com/Sonusrj" target="_blank" rel="noopener" class="btn-ghost">
@@ -449,7 +470,6 @@
 
   </div>
 </section>
-
 <!-- ══════════════════════ EXPERIENCE ══════════════════════ -->
 <section id="experience">
   <div class="container">
