@@ -95,20 +95,8 @@ $$('.case').forEach(card => {
   }));
 });
 
-// Toolkit: click to read, and cycle on its own until the visitor picks one
-const tools = $$('.tool');
-function showTool(key) {
-  tools.forEach(t => t.setAttribute('aria-pressed', t.dataset.tool === key));
-  [$('#tname').textContent, $('#ttext').textContent] = TOOLS[key];
-}
-let auto = 0, n = 0;
-showTool(tools[0].dataset.tool);
-if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
-  auto = setInterval(() => showTool(tools[n = (n + 1) % tools.length].dataset.tool), 3000);
-}
-tools.forEach(t => t.addEventListener('click', () => { clearInterval(auto); showTool(t.dataset.tool); }));
-$('.board').addEventListener('pointerenter', () => clearInterval(auto));
-$('.board').addEventListener('focusin', () => clearInterval(auto));
+// Toolkit tiles are display only
+$$('.tool').forEach(t => t.disabled = true);
 
 // Skill explorer
 $$('[data-skill]').forEach(b => b.addEventListener('click', () => {
@@ -128,7 +116,7 @@ $$('.job').forEach(job => {
 // Project filter
 $$('[data-filter]').forEach(b => b.addEventListener('click', () => {
   $$('[data-filter]').forEach(x => x.setAttribute('aria-pressed', x === b));
-  $$('[data-group]').forEach(g => g.hidden = b.dataset.filter !== 'all' && g.dataset.group !== b.dataset.filter);
+  $$('[data-group]').forEach(g => g.hidden = b.dataset.filter !== 'all' && !g.dataset.group.split(' ').includes(b.dataset.filter));
 }));
 
 // Show the drawn steps when a workflow GIF has not been added yet
@@ -147,3 +135,72 @@ $('#copy').addEventListener('click', async () => {
 });
 
 if (RESUME_URL) $$('[data-resume]').forEach(a => { a.href = RESUME_URL; a.hidden = false; });
+
+// ===== Phone menu =====
+const menu = document.createElement('button');
+menu.type = 'button';
+menu.className = 'menu';
+menu.textContent = 'Menu';
+menu.setAttribute('aria-expanded', 'false');
+$('.top nav').before(menu);
+function setMenu(open) {
+  top_.classList.toggle('open', open);
+  menu.textContent = open ? 'Close' : 'Menu';
+  menu.setAttribute('aria-expanded', open);
+}
+menu.addEventListener('click', () => setMenu(!top_.classList.contains('open')));
+links.forEach(a => a.addEventListener('click', () => setMenu(false)));
+addEventListener('keydown', e => { if (e.key === 'Escape') setMenu(false); });
+
+// Keep the header in place while the menu is open
+addEventListener('scroll', () => { if (top_.classList.contains('open')) top_.classList.remove('away'); }, { passive: true });
+
+// Remove any project image that has not been added yet, so the icon shows instead
+$$('.art img').forEach(img => {
+  img.addEventListener('error', () => img.remove());
+  if (img.complete && !img.naturalWidth && img.loading !== 'lazy') img.remove();
+});
+
+// ===== Scroll progress bar and experience line =====
+const progress = document.createElement('div');
+progress.className = 'progress';
+document.body.append(progress);
+const timeline = $('.timeline');
+function paint() {
+  const max = document.documentElement.scrollHeight - innerHeight;
+  progress.style.transform = `scaleX(${max > 0 ? scrollY / max : 0})`;
+  const box = timeline.getBoundingClientRect();
+  timeline.style.setProperty('--line', Math.min(1, Math.max(0, (innerHeight * 0.7 - box.top) / box.height)));
+}
+addEventListener('scroll', paint, { passive: true });
+addEventListener('resize', paint);
+paint();
+
+// ===== Reveal on scroll =====
+if (!matchMedia('(prefers-reduced-motion: reduce)').matches && 'IntersectionObserver' in window) {
+  const watcher = new IntersectionObserver(entries => entries.forEach(({ target, isIntersecting }) => {
+    if (!isIntersecting) return;
+    watcher.unobserve(target);
+    target.classList.add('in');
+    // Clean up afterwards so hover effects respond instantly
+    setTimeout(() => target.classList.remove('rv', 'in', 'left', 'right', 'pop'), 1600);
+  }), { rootMargin: '0px 0px -8% 0px' });
+
+  const reveal = (selector, style, step = 0.08) => $$(selector).forEach((el, i) => {
+    el.classList.add('rv');
+    if (style) el.classList.add(style);
+    const order = [...el.parentElement.children].indexOf(el);
+    el.style.setProperty('--d', Math.min(order, 6) * step + 's');
+    watcher.observe(el);
+  });
+  reveal('.hello > *', 'left', 0.12);
+  reveal('.board', 'right');
+  reveal('.tool', 'pop');
+  reveal('.pagehead, .sub, .duo > div > h2');
+  reveal('.story', 'left');
+  reveal('.kit li', 'pop', 0.05);
+  reveal('.skilllist button', 'right', 0.06);
+  reveal('.case:nth-child(1)', 'left');
+  reveal('.case:nth-child(2)', 'right');
+  reveal('.mini, .job, .certs li, .education-card, .contact > *');
+}
