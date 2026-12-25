@@ -373,3 +373,12 @@ nav a[aria-current]{color:var(--c900)}
 .brand{display:flex;align-items:center;gap:10px}
 .brand img{width:36px;height:36px;object-fit:contain;border-radius:8px}
 .tool:disabled { cursor: default; color: var(--c900); }
+
+/* Keep the timeline line behind the icons and cards */
+.timeline::after { z-index: 0; }
+.job { z-index: 1; }
+
+/* No line on phones, where the cards are stacked */
+@media (max-width: 640px) {
+  .timeline::after { display: none; }
+}
