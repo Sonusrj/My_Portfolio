@@ -1,5 +1,5 @@
 // Paste your Google Drive resume link between the quotes. The Resume button appears once you do.
-const RESUME_URL = '';
+const RESUME_URL = 'https://drive.google.com/file/d/1-Vpcu0oNcAIp2ugtv4ZQWgyzA9Us8rId/view?usp=sharing';
 
 const TOOLS = {
  "python": [
